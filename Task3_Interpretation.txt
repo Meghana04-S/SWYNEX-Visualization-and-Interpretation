@@ -1,29 +1,65 @@
-
-TASK 3: VISUALIZATION AND INTERPRETATION
+TASK 3: VISUALIZATION AND SCIENTIFIC INTERPRETATION
 
 Dataset: GSE135485
 Study: Endometriosis vs Healthy Endometrium
+Data Type: RNA-seq Gene Expression Data
+Total Genes: 22,340
+Total Samples: 58
 
-RESULTS:
-Upregulated genes: 98
-Downregulated genes: 30
-Not significant genes: 18724
+1. RESULTS
 
-SCIENTIFIC INTERPRETATION:
+- Upregulated genes: 98
+- Downregulated genes: 30
+- Not significant genes: 18,724
+- Genes with missing adjusted p-values: 3,488
 
-The analysis identified 98 upregulated genes
-and 30 downregulated genes.
+2. SCIENTIFIC INTERPRETATION
 
-This indicates that more genes showed increased
-expression than decreased expression.
+The differential gene expression analysis identified 98 upregulated genes and 30 downregulated genes in the analysed dataset.
 
-These findings represent gene expression changes
-in the analysed dataset.
+This indicates that more genes showed increased expression than decreased expression among the genes classified as statistically significant.
 
-LIMITATIONS:
+These differences suggest changes in gene expression patterns between endometriosis and healthy endometrial samples.
 
-The results do not independently establish
-the biological functions of genes or prove
-the cause of endometriosis.
+However, gene expression differences alone cannot establish the biological role of individual genes or explain the complete mechanism of endometriosis.
 
-Further experimental validation is required.
+3. VISUALIZATION INTERPRETATION
+
+Volcano Plot:
+
+The volcano plot represents the relationship between gene expression changes (log2 fold change) and statistical significance (-log10 adjusted p-value). It helps identify genes showing significant upregulation and downregulation.
+
+Gene Expression Heatmap:
+
+The heatmap provides a visual representation of gene expression patterns across samples. It helps explore similarities and differences in expression levels among the selected genes and samples.
+
+Gene Expression Chart:
+
+The gene expression chart summarizes the distribution of upregulated, downregulated and non-significant genes, making the overall results easier to understand.
+
+4. BIOLOGICAL SIGNIFICANCE
+
+Differences in gene expression may provide useful information for understanding molecular changes associated with endometriosis.
+
+The identified differentially expressed genes may serve as candidates for further investigation into disease-associated biological pathways and molecular mechanisms.
+
+Further functional enrichment and experimental studies would be required to establish their biological significance.
+
+5. LIMITATIONS
+
+- The analysis is based on one selected GEO dataset (GSE135485).
+- The results do not independently establish the biological functions of the identified genes.
+- Missing adjusted p-values may affect the interpretation of some genes.
+- Gene expression differences do not prove the cause of endometriosis.
+- Further experimental validation and independent datasets are required to confirm the findings.
+
+6. CONCLUSION
+
+The analysis successfully visualized and summarized gene expression differences between endometriosis and healthy endometrial samples.
+
+A total of 98 upregulated and 30 downregulated genes were identified among the genes with available adjusted p-values.
+
+The visualizations helped communicate the differential expression results and provided an initial understanding of molecular differences associated with endometriosis.
+
+This analysis provides a foundation for further bioinformatics investigation.
+

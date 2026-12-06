@@ -1,0 +1,29 @@
+
+TASK 3: VISUALIZATION AND INTERPRETATION
+
+Dataset: GSE135485
+Study: Endometriosis vs Healthy Endometrium
+
+RESULTS:
+Upregulated genes: 98
+Downregulated genes: 30
+Not significant genes: 18724
+
+SCIENTIFIC INTERPRETATION:
+
+The analysis identified 98 upregulated genes
+and 30 downregulated genes.
+
+This indicates that more genes showed increased
+expression than decreased expression.
+
+These findings represent gene expression changes
+in the analysed dataset.
+
+LIMITATIONS:
+
+The results do not independently establish
+the biological functions of genes or prove
+the cause of endometriosis.
+
+Further experimental validation is required.
